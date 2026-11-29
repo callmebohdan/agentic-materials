@@ -1,0 +1,4 @@
+.env
+*.local.md
+settings.json
+settings.local.json
