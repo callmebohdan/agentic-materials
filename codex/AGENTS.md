@@ -17,6 +17,7 @@ These rules apply to software work in every repository. A repository's own `AGEN
 - Ask before committing, pushing, opening a pull request, or changing branches. Once authorized for a task, do not ask again for the same action.
 - Ask before adding or upgrading dependencies, changing schemas, or running migrations.
 - Ask before destructive or external actions, including force-push, `git reset --hard`, `git clean -f`, deleting files or branches, and `--no-verify`.
+- For GitHub writes (pushes, pull requests, issues, comments, and reviews), use local Git and `gh` with the intended human account unless I explicitly request a connector. Check the effective Git author and active `gh` account before writing; ask if the owner is unclear. Verify the resulting pull request has no GitHub App attribution.
 - Do not expose secrets in output, logs, files, or commits; redact sensitive values. Do not read `.env`-style files unless the task requires it.
 ## 0xSDLC
 
